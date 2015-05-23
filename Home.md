@@ -10,11 +10,14 @@ This timer counts cumulative time on the laser tube, and cumulative user time be
 
 **Backlight color indicates state:**
 
-**Violet **- booting up
+**Violet**
+- booting up
 
-**Blue **- user time is zero, laser beam is off
+**Blue**
+- user time is zero, laser beam is off
 
-**Red **- Laser is firing
+**Red**
+- Laser is firing
 
 **Yellow**
 --- user time is > zero
