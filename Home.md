@@ -5,6 +5,7 @@ This project was created for the Dallas Makerspace Laser Cutter(s).
 It allows end users to track their usage time, to more easily calculate usage payment due, and it allows laser committee maintainers to track usage on the laser tube.
 
 **Using the timer**
+
 This timer counts cumulative time on the laser tube, and cumulative user time between presses of the blue button. Units are Hours:Minutes:Seconds.
 
 **Backlight color indicates state:**
