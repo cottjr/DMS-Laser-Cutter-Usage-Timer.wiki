@@ -20,9 +20,9 @@ This timer counts cumulative time on the laser tube, and cumulative user time be
 - Laser is firing
 
 **Yellow**
---- user time is > zero
---- laser beam is off
---- please pay and hit the blue button to clear user time
+- user time is > zero
+- laser beam is off
+- please pay and hit the blue button to clear user time
 
 Note that this counts time the laser is actually firing, not elapsed time as we've been trained to read from the PC print driver. Hence, if you raster or use duty cycle cuts (ie. less than 100% power settings), you'll notice that this timer reports less time than the print driver. That's as intended, because tube life scales with beam time, not elapsed time. So go ahead and pay according to this usage timer.
 
