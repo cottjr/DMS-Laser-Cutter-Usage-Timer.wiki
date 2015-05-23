@@ -27,7 +27,7 @@ This timer counts cumulative time on the laser tube, and cumulative user time be
 Note that this counts time the laser is actually firing, not elapsed time as we've been trained to read from the PC print driver. Hence, if you raster or use duty cycle cuts (ie. less than 100% power settings), you'll notice that this timer reports less time than the print driver. That's as intended, because tube life scales with beam time, not elapsed time. So go ahead and pay according to this usage timer.
 
 
-**About the usage timer - here are a few extra tidbits for the maintenance crew.**
+**About the usage timer - a few extra tidbits for the maintenance crew.**
 
 This timer uses the Arduino EEPROM module to save time count.  But it appears that Arduino flash only supports ~ 100,000 writes to any one location.  Until / unless somebody wants to mess with the code, there are currently 2 features to address this:
 
