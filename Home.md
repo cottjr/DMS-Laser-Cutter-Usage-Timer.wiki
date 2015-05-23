@@ -2,7 +2,7 @@ Welcome to the DMS-Laser-Cutter-Usage-Timer wiki!
 
 **This project was created for the Dallas Makerspace Laser Cutter(s).**
 
-It allows end users to track their usage time, to more easily calculate usage payment due, and it allows laser committee maintainers to track usage on the laser tube.
+It allows end users to track their usage time, to more easily calculate usage payment due, and it allows laser committee maintainers to track laser tube usage (since the laser tube is a consumable).
 
 **Using the timer**
 
